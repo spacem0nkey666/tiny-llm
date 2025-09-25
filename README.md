@@ -1,8 +1,4 @@
-Adi <masepduiadi@gmail.com>
-	
-1:14 AM (0 minutes ago)
-	
-to me
+
 # Tiny GPT - Mini Language Model
 
 A tiny implementation of GPT from scratch using PyTorch. Built for learning and experimentation.
